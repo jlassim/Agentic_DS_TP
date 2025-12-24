@@ -19,7 +19,7 @@ Le projet utilise **Ollama LLaMA 3.1:8B** comme moteur LLM pour les agents.
 ## Structure du projet
 agentic_ds_tp/
 │
-├─ agents/ # Agents Python (planner, data analyst, modeller, report writer)
+├─ agents/ # Agents Python (planner, data analyst, modeller, report writer)\n 
 ├─ tools/ # Outils pour l'EDA (CSVReaderTool, DataStatsTool)
 ├─ data/ # Datasets CSV (Titanic, Iris)
 ├─ report_final.md # Rapport généré pour Titanic
@@ -28,10 +28,21 @@ agentic_ds_tp/
 ├─ requirements.txt # Dépendances Python
 ├─ .gitignore # Ignorer venv, fichiers temporaires, etc.
 └─ README.md
-## Installation
+##
 
 ### Cloner le dépôt
 
-```bash
+```` ```bash ```` 
 git clone git@github.com:jlassim/Agentic_DS_TP.git
 cd Agentic_DS_TP
+```` ``` ```` 
+## Créer et activer un environnement virtuel
+```` ```bash ```` 
+# Windows
+python -m venv venv
+venv\Scripts\activate
+
+# macOS / Linux
+python3 -m venv venv
+source venv/bin/activate
+```` ``` ```` 
